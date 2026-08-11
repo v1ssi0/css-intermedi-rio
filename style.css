@@ -1,0 +1,23 @@
+*
+{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.quadrado {
+    background-color:brown;
+    width: 100px;
+    height: 100px;
+}
+
+.conteiner {
+    border: 5px solid brown;
+    height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+
+}
+
